@@ -1,0 +1,9 @@
+{
+  "name": "catchup",
+  "version": "0.1.0",
+  "description": "/catchup audits a repo's plans and shows a brief in the chat whose lines open to their proof",
+  "author": {
+    "name": "Bryan"
+  },
+  "types": "./types/index.d.ts"
+}

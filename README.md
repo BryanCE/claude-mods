@@ -7,6 +7,7 @@ Bryan's mods for Claude Code. Each mod lives in its own folder under `plugins/`,
 | Mod | What it does |
 | --- | --- |
 | [bar](plugins/bar) | A color-coded context usage bar above the prompt, toggled with `/bar`. |
+| [catchup](plugins/catchup) | `/catchup` audits a repo's plans against its code and shows a brief in the chat; alt+↑ and alt+↓ move through it from the prompt, alt+Enter opens a line's proof, and a click works too. Needs the keybindings below. |
 
 ## Install on a machine
 
@@ -27,6 +28,14 @@ Answer `y` to add the marketplace, then pick the user scope. To get newer versio
 ```
 claude plugin marketplace update claude-mods
 claude plugin update bar@claude-mods
+```
+
+## catchup keybindings
+
+The brief's hotkeys ride on three engine actions that do nothing without a second pane. Put this in `~/.claude/keybindings.json`:
+
+```json
+{"bindings":[{"context":"Global","bindings":{"alt+up":"pane:previous","alt+down":"pane:next","alt+enter":"pane:close"}}]}
 ```
 
 ## Develop

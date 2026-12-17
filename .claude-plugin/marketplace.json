@@ -11,6 +11,11 @@
       "name": "bar",
       "source": "./plugins/bar",
       "description": "A color-coded context usage bar above the prompt, toggled with /bar"
+    },
+    {
+      "name": "catchup",
+      "source": "./plugins/catchup",
+      "description": "/catchup audits a repo's plans and shows a brief in the chat whose lines open to their proof"
     }
   ]
 }
