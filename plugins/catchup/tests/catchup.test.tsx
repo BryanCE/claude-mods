@@ -65,7 +65,7 @@ test('a click opens a line, arrows and Enter open the next, a closes everything'
   await ui.unmount()
 })
 
-test('alt+↓ lands on the first line, alt+Enter opens it, alt+↑ stays on the first', async ($, on) => {
+test('alt+j lands on the first line, alt+o opens it, alt+k stays on the first', async ($, on) => {
   await start($, on)
   const ui = await $.ui.mount(TOOL_USE)
   await ui.resize({ columns: 80, rows: 12, in: KEY })

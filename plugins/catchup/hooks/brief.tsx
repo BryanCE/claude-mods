@@ -43,13 +43,13 @@ const keyed = (state: BriefState, key: string, count: number): BriefState | null
   return null
 }
 
-// alt+↑, alt+↓ and alt+Enter reach the brief from the prompt: each footer
+// ctrl+alt+↑, ctrl+alt+↓ and ctrl+alt+Enter reach the brief from the prompt: each footer
 // Button carries an engine action that ~/.claude/keybindings.json binds to
 // that chord, so the press is the key the brief's own onKey would get.
 const HOTKEYS = [
-  { key: 'up', label: 'alt+↑', action: 'pane:previous' },
-  { key: 'down', label: 'alt+↓', action: 'pane:next' },
-  { key: 'return', label: 'alt+Enter', action: 'pane:close' },
+  { key: 'up', label: 'ctrl+alt+↑', action: 'pane:previous' },
+  { key: 'down', label: 'ctrl+alt+↓', action: 'pane:next' },
+  { key: 'return', label: 'ctrl+alt+Enter open', action: 'pane:close' },
 ] as const
 
 const buildRows = (brief: Brief, state: BriefState, surface: ClientSurface<BriefState>, width: number, press: (key: string) => void): Row[] => {

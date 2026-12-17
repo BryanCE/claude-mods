@@ -44,7 +44,7 @@ Done when each claim in the brief has been checked by you.
 
 ## 4. Show Bryan the brief
 
-The `catchup` mod draws the brief in the chat: call `mcp__catchup__show` once with it. alt+↑ and alt+↓ move through it from the prompt and alt+Enter opens a line; a click works too. Your reply after the call is one line: the action you take once he answers.
+The `catchup` mod draws the brief in the chat: call `mcp__catchup__show` once with it. ctrl+alt+↑ and ctrl+alt+↓ move through it from the prompt and ctrl+alt+Enter opens a line; a click works too. Your reply after the call is one line: the action you take once he answers.
 
 - `now`: prod `<hash>` (`<date>`) · queue `<empty | N staged>` · tree `<clean | what is dirty>`.
 - `sections`, in this order, each left out when empty:
